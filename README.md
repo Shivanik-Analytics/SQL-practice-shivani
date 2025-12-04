@@ -4,7 +4,7 @@ This repository contains my SQL practice queries and assignments for data analyt
 1. DISTINCT : (used to remove duplicate values from a column)
 
       SELECT
-      DICTINCT column_name
+      DISTINCT column_name
       FROM  table_name
 
 3. LENGTH() : (number of character in string)
