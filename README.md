@@ -40,6 +40,12 @@ This repository contains my SQL practice queries and assignments for data analyt
 8. SET : Used inside the UODATE statement to assign a new value to a column.
 
    SET column_name = 'updated value'
+
+9. CAST : Converting data from one type to another.
+
+   SELECT
+   CAST(purchase_price as float64)
+   FROM table name
    
    
    
