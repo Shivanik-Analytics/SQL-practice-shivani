@@ -46,6 +46,11 @@ This repository contains my SQL practice queries and assignments for data analyt
    SELECT
    CAST(purchase_price as float64)
    FROM table name
+
+10. COALESCE : Can be used to return non-null values in a list
+
+11. CONCAT : Adds strings together to create new text strings that can be used as unique keys.
+    
    
    
    
